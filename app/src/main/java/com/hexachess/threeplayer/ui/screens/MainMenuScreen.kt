@@ -348,7 +348,7 @@ fun MainMenuScreen(
                     modifier = Modifier
                         .clickable {
                             try {
-                                uriHandler.openUri("https://htmlpreview.github.io/?https://raw.githubusercontent.com/hexachess/threeplayer/main/PRIVACY_POLICY.html")
+                                uriHandler.openUri("https://htmlpreview.github.io/?https://raw.githubusercontent.com/VIKASMENARIA/HexaChess/main/PRIVACY_POLICY.html")
                             } catch (_: Exception) {}
                         }
                         .padding(horizontal = 8.dp, vertical = 2.dp)
