@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- King Pedestal Ground Shadow -->
+    <path
+        android:pathData="M34,84 C34,81 74,81 74,84 C74,87 34,87 34,84 Z"
+        android:fillColor="#44000000" />
+
+    <!-- 1. Pedestal Base Tier -->
+    <path
+        android:pathData="M35,80 C35,77 73,77 73,80 L71,83 C71,85 37,85 37,83 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="35"
+                android:startY="77"
+                android:endX="73"
+                android:endY="85"
+                android:type="linear">
+                <item android:color="#FFE57F" android:offset="0.0" />
+                <item android:color="#FFB300" android:offset="0.5" />
+                <item android:color="#FF8F00" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Base Trim Ring -->
+    <path
+        android:pathData="M39,76 C39,74 69,74 69,76 L68,78 C68,79 40,79 40,78 Z"
+        android:fillColor="#FFF8E1" />
+
+    <!-- 2. King Tapered Pillar Body -->
+    <path
+        android:pathData="M40,75 C45,63 47,52 47,43 L61,43 C61,52 63,63 68,75 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="40"
+                android:startY="43"
+                android:endX="68"
+                android:endY="75"
+                android:type="linear">
+                <item android:color="#FFF9C4" android:offset="0.0" />
+                <item android:color="#FFCA28" android:offset="0.4" />
+                <item android:color="#FF8F00" android:offset="0.85" />
+                <item android:color="#C67100" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Collar Ring -->
+    <path
+        android:pathData="M44,42 C44,40 64,40 64,42 C64,44 44,44 44,42 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="44"
+                android:startY="40"
+                android:endX="64"
+                android:endY="44"
+                android:type="linear">
+                <item android:color="#FFFFFF" android:offset="0.0" />
+                <item android:color="#FFD54F" android:offset="0.6" />
+                <item android:color="#FFA000" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 3. Arched Royal Crown Head -->
+    <path
+        android:pathData="M44,40 C41,31 67,31 64,40 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="42"
+                android:startY="31"
+                android:endX="66"
+                android:endY="40"
+                android:type="linear">
+                <item android:color="#FFF9C4" android:offset="0.0" />
+                <item android:color="#FFC107" android:offset="0.5" />
+                <item android:color="#FFA000" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 4. Imperial Cross Finial -->
+    <!-- Vertical Crossbar -->
+    <path
+        android:pathData="M52.5,23 L55.5,23 L55.5,33 L52.5,33 Z"
+        android:fillColor="#FFF8E1" />
+    <!-- Horizontal Crossbar -->
+    <path
+        android:pathData="M49,26 L59,26 L59,29 L49,29 Z"
+        android:fillColor="#FFF8E1" />
+
+    <!-- Center Ruby Gemstone on Cross -->
+    <path
+        android:pathData="M54,26.5 A1.8,1.8 0 1,0 54,30.1 A1.8,1.8 0 1,0 54,26.5"
+        android:fillColor="#E11D48" />
+
+    <!-- Specular Highlight Line on Left Edge -->
+    <!-- Specular Highlight Line on Left Edge -->
+    <path
+        android:pathData="M42,73 C46,62 48,52 48,44"
+        android:strokeWidth="1.2"
+        android:strokeColor="#88FFFFFF"
+        android:strokeLineCap="round" /> <!-- Changed from strokeCap to strokeLineCap -->
+</vector>

@@ -1,0 +1,8 @@
+toml
+[versions]
+# ... other versions
+kotlin = "1.9.22"
+
+[plugins]
+# ... other plugins
+kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
