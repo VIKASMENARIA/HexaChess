@@ -8,7 +8,6 @@ import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.*
@@ -20,7 +19,6 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Dialog
@@ -45,9 +43,9 @@ fun MainMenuScreen(
     onPlayClassicVsAi: (AiDifficulty, TimeControlPreset) -> Unit,
     onPlayClassicPassAndPlay: (TimeControlPreset) -> Unit,
     onPlayClassicMultiplayer: () -> Unit,
+    modifier: Modifier = Modifier,
     isDarkTheme: Boolean = true,
-    onToggleTheme: () -> Unit = {},
-    modifier: Modifier = Modifier
+    onToggleTheme: () -> Unit = {}
 ) {
     var selectedTab by remember { mutableIntStateOf(0) } // 0 = 3-Player Hex, 1 = 2-Player Classic
     var showDifficultyDialog by remember { mutableStateOf(false) }
@@ -79,7 +77,6 @@ fun MainMenuScreen(
 
     val primaryTextColor = if (isDarkTheme) IvoryWhite else Color(0xFF0F172A)
     val secondaryTextColor = if (isDarkTheme) Color(0xFF94A3B8) else Color(0xFF475569)
-    val cardBg = if (isDarkTheme) Color(0xFF101929) else Color(0xFFFFFFFF)
     val cardBorder = if (isDarkTheme) ObsidianBorder else Color(0xFFE2E8F0)
 
     Box(
