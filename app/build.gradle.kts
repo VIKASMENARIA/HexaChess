@@ -19,8 +19,8 @@ android {
         // 2. Update Target SDK to 36
         targetSdk = 36
 
-        versionCode = 15
-        versionName = "2.0.2"
+        versionCode = 100
+        versionName = "3.0.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
